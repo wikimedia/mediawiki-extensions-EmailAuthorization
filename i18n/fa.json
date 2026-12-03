@@ -4,7 +4,8 @@
 			"Beginneruser",
 			"Ebrahim",
 			"Ebraminio",
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"emailauthorization-config-nousersfound": "کاربری یافت نشد.",
@@ -17,7 +18,7 @@
 	"emailauthorization-config-button-search": "جستجو",
 	"emailauthorization-config-button-add": "افزودن",
 	"emailauthorization-config-button-revoke": "ابطال",
-	"emailauthorization-config-button-showall": "نمایش تمام کاربران ویکی",
+	"emailauthorization-config-button-showall": "نمایش همهٔ کاربران ویکی",
 	"emailauthorizationrequest": "درخواست حساب",
 	"emailauthorization-request-label-email": "نشانی ایمیل",
 	"emailauthorization-request-button-submit": "ثبت",
