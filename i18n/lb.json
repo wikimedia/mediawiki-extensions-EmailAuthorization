@@ -49,5 +49,7 @@
 	"emailauthorization-approve-norequestsfound": "Keng Ufroe fir Benotzerkonte fonnt.",
 	"emailauthorization-approve-approved": "$1 akzeptéiert.",
 	"emailauthorization-approve-rejected": "$1 refuséiert.",
-	"emailauthorization-api-error-permissions": "Autorisatioun refuséiert."
+	"emailauthorization-api-error-permissions": "Autorisatioun refuséiert.",
+	"apihelp-emailauthorization-getall-param-limit": "Maximal Zuel vu Resultater fir zeréckzeginn.",
+	"apihelp-emailauthorization-getauthorized-param-limit": "Maximal Zuel vu Resultater fir zeréckzeginn."
 }

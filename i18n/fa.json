@@ -38,5 +38,7 @@
 	"emailauthorization-approve-norequestsfound": "هیچ درخواست حسابی یافت نشد.",
 	"emailauthorization-approve-approved": "$1 تأیید شد.",
 	"emailauthorization-approve-rejected": "$1 رد شد.",
-	"emailauthorization-api-error-permissions": "اجازه داده نشد."
+	"emailauthorization-api-error-permissions": "اجازه داده نشد.",
+	"apihelp-emailauthorization-getall-param-limit": "بیشینهٔ تعداد نتایج برای بازگرداندن.",
+	"apihelp-emailauthorization-getauthorized-param-limit": "بیشینهٔ تعداد نتایج برای بازگرداندن."
 }
